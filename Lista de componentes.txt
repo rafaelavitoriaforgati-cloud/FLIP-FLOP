@@ -1,0 +1,14 @@
+Lista de componentes:
+
+1 - Placa de fenolite 5X5;
+2 - Resistores de 470Ω;
+2 - Resistores de 10KΩ;
+2 - LEDs 5mm;
+2 - Capacitores Eletrolíticos de 100uF;
+2 - Transistores BC547B;
+1 - Borne com duas entradas.
+Percloreto de ferro para corrosão da placa.
+
+"OBS: Este circuito pode ser montado na protoboard, economizando na placa e no 
+percloreto!"
+
